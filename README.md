@@ -1,5 +1,5 @@
 # 📊 Customer Behaviour Data Analytics
-
+DASHBOARD = ![image alt](https://github.com/munnasamarjeet337-hash/customer_behavior_analysis/blob/5f606213d438e0e0fb58b6e0c1e5bc8df00bc59e/customer%20analysis%20dashboard.jpg)
 ## Overview
 
 End-to-end data analytics project analyzing customer behaviour and purchasing patterns using **Python, PostgreSQL, SQL, and Power BI**.
